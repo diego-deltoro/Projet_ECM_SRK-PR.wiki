@@ -1,6 +1,10 @@
 **Projet innovation**
 **Auteurs :** 
-Diego DEL TORO
+* Diego DEL TORO
+*nissin 
+* iroha
+*...
+
 
 
 **Professeur :** M. Pascal
